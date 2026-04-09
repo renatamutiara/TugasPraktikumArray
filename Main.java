@@ -41,6 +41,11 @@ public class Main {
         ArrayOperations.traversal(arr);
         ArrayListOperations.traversal(list);
 
+        // Sort ArrayList
+        ArrayListOperations.sort(list);
+        System.out.println("\nArrayList setelah sorting:");
+        ArrayListOperations.traversal(list);
+
         // Comparison
         Comparison.compareSearch(arr, list, key);
     }
